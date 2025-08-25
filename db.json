@@ -1,0 +1,39 @@
+{
+  "posts": [
+    {
+      "id": "8kn7er3f",
+      "title": "训练营",
+      "content": "React12345 基础进阶"
+    },
+    {
+      "id": "gkjic6o8",
+      "title": "训练营",
+      "content": "React1234 基础进阶"
+    },
+    {
+      "id": "ncs2h3lb",
+      "title": "训练营",
+      "content": "React123 基础进阶"
+    },
+    {
+      "id": "rymdl9k9",
+      "title": "训练营",
+      "content": "React12 基础进阶"
+    },
+    {
+      "id": "kyerdxow",
+      "title": "训练营",
+      "content": "React1 基础进阶"
+    },
+    {
+      "id": "uul9isvy",
+      "title": "训练营",
+      "content": "React 基础进阶"
+    },
+    {
+      "id": "imvu6o4m",
+      "title": "训练营",
+      "content": "Vue 基础到进阶"
+    }
+  ]
+}

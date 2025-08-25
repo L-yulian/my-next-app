@@ -1,6 +1,6 @@
 "use client";
 import React from "react";
-import { photos } from "@/app/data";
+import { photos } from "@/data";
 import Image from "next/image";
 import { useRouter } from "next/navigation";
 export default function PhotoModal({

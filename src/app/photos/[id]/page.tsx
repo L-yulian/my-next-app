@@ -1,5 +1,5 @@
 import React from "react";
-import { photos } from "@/app/data";
+import { photos } from "@/data";
 import Image from "next/image";
 
 export default async function Photos({ params }: { params: { id: string } }) {

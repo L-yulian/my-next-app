@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { photos } from "./data";
+import { photos } from "../data";
 import Link from "next/link";
 export default function Home() {
   return (
